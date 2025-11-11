@@ -1,0 +1,37 @@
+[
+  {
+    "vitesse_m_s": 0.5,
+    "angle_deg": -35,
+    "duree_s": 19.09
+  },
+  {
+    "vitesse_m_s": 1.0,
+    "angle_deg": 35,
+    "duree_s": 2.75
+  },
+  {
+    "vitesse_m_s": 1.39,
+    "angle_deg": -35,
+    "duree_s": 1.78
+  },
+  {
+    "vitesse_m_s": 1.39,
+    "angle_deg": -35,
+    "duree_s": 4.86
+  },
+  {
+    "vitesse_m_s": 1.39,
+    "angle_deg": -35,
+    "duree_s": 6.87
+  },
+  {
+    "vitesse_m_s": 1.39,
+    "angle_deg": 35,
+    "duree_s": 1.27
+  },
+  {
+    "vitesse_m_s": 1.39,
+    "angle_deg": 9.46,
+    "duree_s": 1.09
+  }
+]
